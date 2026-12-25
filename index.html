@@ -4,35 +4,46 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Co-Creation Space</title>
-        <link rel="stylesheet" href="css/main.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="stylesheet.css">
     </head>
     <body>
         <header class="site-header">
             <nav class ="main-nav" aria-label="Hauptmenue">
-                <span href="/" class="logo">Co-Creation Space</span>
-                <img src="assets/Logo_CoCreationSpace.svg" alt= "Logo_CoCreationSpace" class="logo-img">
-                <ul class="nav-menu">
-                    <li><a href="#hero">Start</a></li>
-                    <li><a href="#konzept">Features</a></li>
-                    <li><a href ="#gruenderinnenKuenstlerInnen">Gründerinnen & Künster*Innen</a></li>
-                    <li><a href="#aktuelles">Aktuelles</a></li>
-                    <li><a href="#kontakt">Kontakt</a></li>
-                </ul>
-                <button class="nav-toggle" aria-expanded="false">☰</button>
+                <section class="logo-small">
+                    <span href="/" class="logo">Co-Creation Space</span>
+                    <img src="assets/Logo_CoCreationSpace.svg" alt= "Logo_CoCreationSpace" class="logo-img-small">
+                </section>
+                <section class="nav-menu">
+                    <ul class="nav-links">
+                        <li><a href="#hero">Start</a></li>
+                        <li><a href="#konzept">Features</a></li>
+                        <li><a href ="#gruenderinnenKuenstlerInnen">Gründerinnen & Künster*Innen</a></li>
+                        <li><a href="#aktuelles">Aktuelles</a></li>
+                        <li><a href="#kontakt">Kontakt</a></li>
+                    </ul>
+                    <button class="nav-toggle" aria-expanded="false">☰</button>
+                </section>
             </nav>
         </header>
         <main>
             <section class ="hero">
-                <h1>Co-Creation Space</h1>
-                 <h3>Ein Raum, in dem kreative Projekte entstehen</h3>
-                <img src="assets/Logo_CoCreationSpace.svg" alt="Logo_CoCreationSpace" class="logo-img">
+                <article class="logo-text-big">
+                    <h1>Co-Creation Space</h1>
+                    <h3>Ein Raum, in dem kreative Projekte entstehen</h3>
+                </article>
+                <article class="logo-big">
+                    <img src="assets/Logo_CoCreationSpace.svg" alt="Logo_CoCreationSpace" class="logo-img">
+                </article>
             </section>
             <section class ="konzept">
                 <h2>Konzept</h2>
-                <article class="konzeptCart">
+                <article class="konzeptCard">
                     <img src="assets/gemeinsamGeteilterRaum.svg" alt="gemeinsam geteilter Raum" class="card-img">
                     <div>
-                        <h3>gemeinsam geteilter Raum</h3>
+                        <h3>Gemeinsam geteilter Raum</h3>
                         <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. </p>
                     </div>
                 </article>
@@ -54,7 +65,7 @@
             <section class="gruenderinnenKuenstlerInnen">
                  <h2>Gründerinnen & Künster*innen</h2>
                  <article class="personCard">
-                    <img >
+                    <img class>
                     <h3>Lina Stawiarski</h3>
                     <p>more infos</p>
                  </article>
@@ -68,9 +79,9 @@
             <section class ="aktuelles">
                 <h2>Aktuelles</h2>
                 <article class="aktuellesCard">
-                    <div>
+                    <div class="dateImage">
                         <p class="date">20.02.2027</p>
-                        <img>
+                        <div class = "newsImage"></div>
                     </div>
                     <div>
                         <h3>Event: gemeinsames Malen in Stille</h3>
@@ -78,9 +89,9 @@
                     </div>
                 </article>
                  <article class="aktuellesCard">
-                    <div>
+                    <div class="dateImage">
                         <p class="date">15.02.2027</p>
-                        <img>
+                        <div class = "newsImage"></div>
                     </div>
                     <div>
                         <h3>Newsletter des Co-Creation Space</h3>
@@ -88,9 +99,9 @@
                     </div>
                 </article>
                  <article class="aktuellesCard">
-                    <div>
+                    <div class="dateImage">
                         <p class="date">01.02.2027</p>
-                        <img>
+                        <div class = "newsImage"></div>
                     </div>
                     <div>
                         <h3>KünstlerInnen gesucht</h3>
@@ -98,9 +109,9 @@
                     </div>
                 </article>
                  <article class="aktuellesCard">
-                    <div>
+                    <div class="dateImage">
                         <p class="date">15.01.2027</p>
-                        <img>
+                        <div class = "newsImage"></div>
                     </div>
                     <div>
                         <h3>Gründung des Co-Creation Space</h3>

@@ -1,0 +1,103 @@
+*,*::before, *::after{box-sizing: border-box; margin:0; padding:0}
+
+:root{
+    --color-primary:#FAFAFA ; 
+    --color-accent:#333333 ;
+    --font-body: 'Inter', sans-serif;
+    --font-heading: 'Inter', sans-serif;
+    --max-width: 1400px;
+    --text-sm: 0.875rem;   /* 14px – Footer, Captions */
+    --text-base: 1rem;     /* 16px – Fließtext */
+    --text-xl: 1.5625rem;     /* 25px – h3 */
+    --text-2xl: 1.9375rem;    /* 31px – h2 */
+    --text-3xl: 3.8125rem;    /* 61px – h1 */
+    --weight-regular: 400;
+    --weight-medium: 500;
+    --weight-semibold: 600;
+    --letter-spacing:-0.2%;
+}
+
+body{
+    background-color: var(--color-primary);
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    line-height: 1.6;
+    letter-spacing: var(--letter-spacing);
+    margin-left: 20%;
+    margin-right:20%;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  letter-spacing: var(--letter-spacing);
+  line-height: 1.2;
+  margin-bottom: var(--space-md);
+}
+
+h1 { font-size: var(--text-3xl); font-weight: var(--weight-regular); }
+h2 { font-size: var(--text-2xl); font-weight:var(--weight-semibold); padding-bottom: var(--text-xl);}
+h3 { font-size: var(--text-xl); font-weight: var(--weight-medium); }
+
+p {padding-bottom: var(--text-3xl);}
+
+
+.main-nav{
+   display: flex; 
+   justify-content: space-between;
+   height: 16px;
+   margin-left:-20%;
+   margin-right:-20%;
+}
+
+.logo-small{
+    display:flex;
+}
+
+.nav-menu{
+    display:flex;
+    flex-direction: column;
+}
+
+.hero{
+    margin-top: 150px;
+    display: flex;
+    justify-content: center;
+    height:100%;
+    margin-bottom: 150px;
+    margin-left:-20%;
+}
+
+.logo-text-big{
+    display:flex;
+    flex-direction: column;
+}
+
+
+
+.konzeptCard{
+    display:flex;
+    align-items:flex-start;
+}
+
+.card-img{
+    width: 100px;
+    margin-right:20px;
+}
+
+.aktuellesCard{
+    display:flex;
+}
+
+
+.date{
+    padding-bottom:0;
+    padding-right: 20px;
+}
+
+.newsImage{
+    height:65px;
+    width: 85px;
+    background-color: hotpink;
+}
+
+
