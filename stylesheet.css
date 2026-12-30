@@ -55,8 +55,10 @@ p {padding-bottom: var(--text-3xl);}
 
 .nav-links{
     list-style: none;
-   
+    display: none;
 }
+
+
 
 nav li a{
     text-decoration: none;
